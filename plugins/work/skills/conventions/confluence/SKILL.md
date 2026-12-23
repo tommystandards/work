@@ -1,11 +1,11 @@
 ---
 name: confluence
-description: Use when creating, editing or fixing a Confluence page, including a design page and any diagram on it, through the Atlassian connector.
+description: Use when creating, editing or fixing a Confluence page, including a design page or a diagram on it, through the Atlassian connector.
 ---
 
 # Writing a Confluence page
 
-Owns how a page is written to Confluence through the connector and checked. A design page's contents are `design:approach`; its layout and diagrams follow documentation-standards' `page-layout` and `diagram` conventions when selected.
+Owns how a page is written to Confluence through the connector and checked. A design page's contents are `design:approach`; its layout and diagrams follow tommystandards/documentation' `page-layout` and `diagram` conventions when selected.
 
 - Write straight into a page the user owns or was assigned, publishing as you go; ask first for anyone else's. Change a page's type (a live doc to a page), location, access or watchers only on an explicit request.
 - Read the connector's content format guide for the tool you call, then read and write with `contentFormat: html`.
@@ -36,7 +36,7 @@ Make every reference a link. Link a section ("see X", "risk 2") with `<a href="#
 
 ## Diagrams
 
-- Follow the organisation's diagram standard, or else draw Mermaid as the `diagram` convention says, showing the mechanism the page explains. Where the harness provides a tool that builds the macro putting it on the page, use it; otherwise give the user the diagram source to add or to replace an existing diagram with, say which section and diagram it belongs to and say the page does not yet show it.
+- Follow the organisation's diagram standard, or else draw Mermaid as the `diagram` convention says, showing the mechanism the page explains. Where the agent has a tool that builds the macro putting it on the page, use it; otherwise give the user the diagram source to add or to replace an existing diagram with, say which section and diagram it belongs to and say the page does not yet show it.
 - Set a text colour on every filled node.
 - On a `live` page, change or remove an existing diagram in the editor; an API write adds a duplicate.
 
