@@ -8,12 +8,12 @@ description: Use when starting, continuing or wrapping up a piece of work, when 
 Owns keeping work visible to the team and finishing what is started. Every message follows `work:ask`.
 
 - Before work expected to take longer than about a day, and before writing code, draft a short plan message to the lead or the colleague who owns the area, with `work:ask-person`.
-- Offer to open a draft pull request on the first day, even as a skeleton, for a change to the employer's repository whose design the team has accepted. Open none for personal tooling or for work awaiting a decision.
-- Offer a one-line daily status for stand-up or chat: what you are doing and what is unclear.
-- Keep at most two pieces of work in progress, one main and one small. When the user starts a third, say so once and ask which to finish or drop.
-- Offer an end-of-day sweep: list every pull request and tracker item the user owns, and say for each whether it is moving, blocked (on whom), waiting for review, not started, done or should be closed, with the reason. A dropped item with a stated reason is finished.
-- Raise a grey area with its owner as `work:ask-the-team` or `work:ask-person` say.
+- Offer to open a draft pull request on the first day, even as a skeleton, for a change to the employer's repository that needs no design or whose design `work:designs` says is accepted. Open none for work awaiting a decision, or where `work:personal-tooling` says to open none.
+- Offer a one-line daily status for stand-up or chat: what the user is doing and what is unclear.
+- Keep at most two pieces of work in progress, one large and one small. Work is in progress from its first commit until it is merged or dropped, including while it is blocked or waits for review; read it from the user's open pull requests and tracker items. When the user starts work that would break the limit, say so once and ask which to finish or drop.
+- Offer an end-of-day sweep: list every pull request and tracker item the user owns, and say for each whether it is moving, blocked (on whom), waiting for review, not started, done or dropped, with the reason. A dropped item is finished once it is closed.
+- Raise an undecided behaviour, wording or scope with its owner as `work:ask-the-team` says, and a short note to a named person as `work:ask-person` says.
 
 ## Check
 
-Check that a plan was drafted before code on work longer than a day, a draft pull request was offered where one applies, no third piece of work is in progress unflagged, and every owned pull request and item has a stated outcome.
+Check that a plan was drafted before code on work longer than a day, a draft pull request was offered where one applies, no work beyond the limit is in progress unflagged, and, where the user took the sweep, every owned pull request and item has a stated outcome.

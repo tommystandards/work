@@ -2,7 +2,7 @@
   "author": {
     "name": "Tommy Seery"
   },
-  "description": "Apply the generic skills for working at any employer: drafting messages to people, replying to reviewers, designs on Confluence and feature plans.",
+  "description": "Apply the generic skills for working at any employer: drafting messages to people, replying to reviewers, designs on Confluence, feature plans and keeping work visible.",
   "name": "work",
   "skills": [
     "./skills/conventions/",
