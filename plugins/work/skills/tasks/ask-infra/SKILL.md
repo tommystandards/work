@@ -1,6 +1,10 @@
 ---
 name: ask-infra
 description: Use when drafting a request for infrastructure or access because a deployment, pipeline or environment is blocked by something the user doesn't hold, such as "ask infra" or "ask DevOps".
+metadata:
+  covers-phrases: ["ask infra", "ask devops", "ask ops", "ask the platform team", "request access", "need access", "don't have access", "no access", "missing permission", "missing permissions"]
+  loads-on: {say: Ask infra for pull access}
+  not-on: {say: Pull the image}
 ---
 
 # Ask for infrastructure or access

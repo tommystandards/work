@@ -1,6 +1,11 @@
 ---
 name: draft-comment
 description: Use when drafting review findings or pull request feedback on someone else's code for the user to paste under their own name, including every finding from a code review.
+metadata:
+  covers-moments: [review]
+  covers-phrases: ["leave a comment", "leave a review comment", "draft a comment", "draft comments", "draft a review comment", "draft review comments", "write a review comment", "write review comments", "comment on their"]
+  loads-on: {run: gh pr diff 12}
+  not-on: {run: gh pr view 12}
 ---
 
 # Draft a review comment

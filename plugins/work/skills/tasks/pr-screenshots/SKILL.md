@@ -1,6 +1,12 @@
 ---
 name: pr-screenshots
 description: Use when opening or updating a pull request that changes the user interface, to capture real screenshots of the running app.
+metadata:
+  covers-files: ["**/*.tsx", "**/*.jsx", "**/*.vue", "**/*.svelte", "**/*.razor", "**/*.cshtml", "**/*.css", "**/*.scss", "**/*.html"]
+  covers-phrases: ["screenshot", "screenshots"]
+  covers-commands: ["gh pr create", "gh pr edit"]
+  loads-on: {run: gh pr create --fill}
+  not-on: {write: src/orders.ts}
 ---
 
 # Screenshots on a UI pull request

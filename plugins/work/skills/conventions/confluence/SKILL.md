@@ -1,6 +1,10 @@
 ---
 name: confluence
 description: Use when creating, editing or fixing a Confluence page, including a design page or a diagram on it, through the Atlassian connector.
+metadata:
+  covers-tools: ["*tlassian*/create*onfluence*", "*tlassian*/update*onfluence*", "*tlassian*/*onfluence*create*", "*tlassian*/*onfluence*update*", "*onfluence*/*create*", "*onfluence*/*update*"]
+  loads-on: {use: atlassian/updateConfluencePage}
+  not-on: {use: atlassian/getConfluencePage}
 ---
 
 # Writing a Confluence page

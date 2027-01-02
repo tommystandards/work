@@ -1,6 +1,11 @@
 ---
 name: designs
 description: Use when choosing a change's design level at an employer, or writing, placing or getting acceptance for its requirements and design, especially a database migration.
+metadata:
+  covers-files: ["**/designs/**/*.md", "**/migrations/**/*.sql", "**/migrations/**/*.cs", "**/migrations/**/*.py", "**/migrations/**/*.ts", "**/migrations/**/*.js", "**/migrations/**/*.java", "**/migrations/**/*.rb", "**/migrations/**/*.go", "**/migrations/**/*.kt", "**/Migrations/**/*.sql", "**/Migrations/**/*.cs", "**/Migrations/**/*.py", "**/Migrations/**/*.ts", "**/Migrations/**/*.js", "**/Migrations/**/*.java", "**/Migrations/**/*.rb", "**/Migrations/**/*.go", "**/Migrations/**/*.kt", "**/migration/**/*.sql", "**/migration/**/*.cs", "**/migration/**/*.py", "**/migration/**/*.ts", "**/migration/**/*.js", "**/migration/**/*.java", "**/migration/**/*.rb", "**/migration/**/*.go", "**/migration/**/*.kt", "**/versions/*.py"]
+  covers-moments: [plan]
+  loads-on: {write: src/main/resources/db/migration/V12__drop_column.sql}
+  not-on: {run: git status}
 ---
 
 # Designs at work

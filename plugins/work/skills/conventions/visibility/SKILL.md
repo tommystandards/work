@@ -1,6 +1,11 @@
 ---
 name: visibility
 description: Use when starting, continuing or wrapping up a piece of work, when the user starts another one, or when preparing a stand-up status or an end-of-day sweep, to keep work visible to the team and finish what is started.
+metadata:
+  covers-moments: [plan, report]
+  covers-phrases: ["stand-up", "standup", "end of day", "end-of-day", "status update", "what's in progress", "what am i working on"]
+  loads-on: {say: Write my stand-up}
+  not-on: {say: Write the export}
 ---
 
 # Work visibility
