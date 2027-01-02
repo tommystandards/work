@@ -2,8 +2,8 @@
 name: feature-plan
 description: Use when starting, continuing or handing off a story in a Feature with several stories, to keep one shared plan with the agreed design and the order things go live.
 metadata:
-  covers-phrases: ["feature plan", "next story", "this story", "the story", "new story", "user story", "next increment"]
-  loads-on: {say: Start the next story}
+  covers-phrases: ["feature plan", "next story", "this story", "the story", "new story", "user story", "start story", "continue story", "resume story", "pick up story", "finish story", "hand off story", "hand over story", "next increment"]
+  loads-on: {say: Continue story 1234}
   not-on: {say: Start the server}
 ---
 

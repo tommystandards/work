@@ -4,7 +4,8 @@ description: Use when opening or updating a pull request that changes the user i
 metadata:
   covers-files: ["**/*.tsx", "**/*.jsx", "**/*.vue", "**/*.svelte", "**/*.razor", "**/*.cshtml", "**/*.css", "**/*.scss", "**/*.html"]
   covers-phrases: ["screenshot", "screenshots"]
-  loads-on: {write: src/Orders.tsx}
+  covers-commands: ["gh pr create", "gh pr edit"]
+  loads-on: {run: gh pr create --fill}
   not-on: {write: src/orders.ts}
 ---
 
