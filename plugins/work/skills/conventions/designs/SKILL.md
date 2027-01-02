@@ -1,6 +1,11 @@
 ---
 name: designs
 description: Use when choosing a change's design level at an employer, or writing, placing or getting acceptance for its requirements and design, especially a database migration.
+metadata:
+  covers-files: ["designs/**/*.md", "**/migrations/**/*.sql", "**/migrations/**/*.cs", "**/migrations/**/*.py", "**/migrations/**/*.ts", "**/migrations/**/*.js", "**/migrations/**/*.java", "**/Migrations/**/*.sql", "**/Migrations/**/*.cs", "**/Migrations/**/*.py", "**/Migrations/**/*.ts", "**/Migrations/**/*.js", "**/Migrations/**/*.java"]
+  covers-moments: [plan]
+  loads-on: {write: src/export.cs}
+  not-on: {run: git status}
 ---
 
 # Designs at work

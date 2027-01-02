@@ -1,6 +1,10 @@
 ---
 name: ask-person
 description: Use when drafting a short chat message or DM to a named person, such as "tell Sam", "let X know" or wording for a colleague, including inside another answer.
+metadata:
+  covers-phrases: ["tell", "let them know", "let him know", "let her know", "let everyone know", "let the team know", "know that", "dm", "ping", "message to", "draft a message", "send a message", "write a message"]
+  loads-on: {say: Let her know the worker is out}
+  not-on: {say: Roll the worker out}
 ---
 
 # Ask a person

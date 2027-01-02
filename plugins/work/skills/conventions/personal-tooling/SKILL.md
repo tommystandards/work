@@ -1,6 +1,11 @@
 ---
 name: personal-tooling
 description: Use when setting up, changing or using agent tooling, instructions, plugin selections or notes in an employer's repository, to keep them out of its commits, branches, pull requests and tracker.
+metadata:
+  covers-files: ["**/AGENTS.md", "**/AGENTS.local.md", "**/AGENTS.override.md", "**/CLAUDE.md", "**/CLAUDE.local.md", "**/.claude/**", "**/.codex/**", "**/.agents/**", "**/.tjentic/**", "**/.mcp.json"]
+  covers-commands: ["claude plugin", "codex plugin", "claude mcp", "codex mcp"]
+  loads-on: {write: CLAUDE.md}
+  not-on: {write: README.md}
 ---
 
 # Personal tooling in an employer's repository

@@ -1,6 +1,10 @@
 ---
 name: ask-the-team
 description: Use when drafting a question to the team that owns an undecided requirement, behaviour, wording, scope or design, before building the unclear part.
+metadata:
+  covers-phrases: ["ask the team", "ask product", "ask design", "ask the product owner", "ask the po", "requirement is unclear", "requirements are unclear", "unclear requirement", "not in the story", "not in the ticket"]
+  loads-on: {say: Ask the team whether archived orders show}
+  not-on: {say: Show archived orders}
 ---
 
 # Ask the team

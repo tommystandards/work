@@ -1,6 +1,10 @@
 ---
 name: ask
 description: Use when drafting any message to a person about work, including a short "let X know" or "tell Sam" inside another answer.
+metadata:
+  covers-phrases: ["tell", "let them know", "let him know", "let her know", "let everyone know", "let the team know", "know that", "dm", "ping", "message to", "draft a message", "send a message", "write a message", "ask infra", "ask devops", "ask the team", "ask product", "ask design", "request access", "stand-up", "standup"]
+  loads-on: {say: Tell Sam the design is ready}
+  not-on: {say: Handle the error message}
 ---
 
 # Messages to people
